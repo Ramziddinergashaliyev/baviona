@@ -1,0 +1,369 @@
+{
+    "nav": {
+        "home": "Startseite",
+        "about": "Über uns",
+        "services": "Unsere Leistungen",
+        "resources": "Ressourcen",
+        "contact": "Kontakt"
+    },
+    "header": {
+        "quote": "Angebot anfordern",
+        "menu": "Menü"
+    },
+    "hero": {
+        "badge": "Globaler Beschaffungs- und Handelspartner",
+        "title": "Märkte verbinden.",
+        "titleAccent": "Chancen schaffen.",
+        "text": "Ihr globaler Beschaffungs- und Handelspartner für eine stärkere, vernetztere Zukunft.",
+        "explore": "Lösungen entdecken",
+        "contact": "Kontakt aufnehmen"
+    },
+    "features": {
+        "network": {
+            "title": "Globales Netzwerk",
+            "text": "Zugang zu geprüften Lieferanten in über 50 Ländern."
+        },
+        "partners": {
+            "title": "Vertrauenswürdige Partner",
+            "text": "Strenge Prüfung auf Qualität und Compliance."
+        },
+        "support": {
+            "title": "Support aus einer Hand",
+            "text": "Beschaffung, Logistik und After-Sales-Service."
+        },
+        "scalable": {
+            "title": "Skalierbare Lösungen",
+            "text": "Maßgeschneiderte Beschaffungslösungen für Unternehmen jeder Größe."
+        }
+    },
+    "who": {
+        "tag": "Über Baviona",
+        "title": "Wer",
+        "titleAccent": "wir sind",
+        "text": "Die Baviona Group ist ein globaler Beschaffungs- und Handelspartner, der Unternehmen mit vertrauenswürdigen Lieferanten, hochwertigen Produkten und zuverlässigen Logistiklösungen verbindet. Wir vereinfachen den internationalen Handel, schaffen Mehrwert über Grenzen hinweg und helfen unseren Partnern, mit Zuversicht zu wachsen.",
+        "button": "Mehr erfahren",
+        "cards": {
+            "sourcing": {
+                "title": "Beschaffungsexzellenz",
+                "text": "Wir finden die richtigen Lieferanten für Ihre genauen Anforderungen."
+            },
+            "quality": {
+                "title": "Qualitätssicherung",
+                "text": "Strenge Qualitätskontrollen und Inspektionen für globale Standards."
+            },
+            "logistics": {
+                "title": "Zuverlässige Logistik",
+                "text": "Effizienter Versand und Lieferung, damit Ihr Geschäft in Bewegung bleibt."
+            }
+        }
+    },
+    "directions": {
+        "title": "Unsere Kern",
+        "titleAccent": "bereiche",
+        "subAccent": "Vielfältige Produktlinien.",
+        "sub": "Globale Reichweite. Echte Chancen.",
+        "items": {
+            "biological": {
+                "title": "Biologische Produkte",
+                "text": "Inhaltsstoffe, Extrakte und biobasierte Lösungen für ein gesünderes Morgen."
+            },
+            "food": {
+                "title": "Lebensmittel & Agrarprodukte",
+                "text": "Hochwertige Lebensmittel und Agrarrohstoffe aus vertrauenswürdigen Quellen."
+            },
+            "raw": {
+                "title": "Rohstoffe & Commodities",
+                "text": "Wesentliche Materialien für Industrie und globale Lieferketten."
+            },
+            "trading": {
+                "title": "Allgemeiner Handel & globale Lieferung",
+                "text": "Flexible Handelslösungen für eine breite Palette von Produkten."
+            }
+        }
+    },
+    "global": {
+        "tag": "Weltweite Reichweite",
+        "title": "Globaler Handel",
+        "titleAccent": "ohne Grenzen",
+        "text": "Wir verbinden Märkte auf der ganzen Welt, bauen stärkere Lieferketten auf und schaffen neue Chancen für Unternehmen überall.",
+        "button": "Unser globales Netzwerk",
+        "regions": {
+            "northAmerica": "Nordamerika",
+            "europe": "Europa",
+            "asia": "Asien",
+            "africa": "Afrika",
+            "southAmerica": "Südamerika",
+            "oceania": "Ozeanien"
+        }
+    },
+    "approach": {
+        "reliability": {
+            "title": "Zuverlässigkeit",
+            "text": "Verlässliche Partner, die konstante Ergebnisse liefern."
+        },
+        "quality": {
+            "title": "Qualität",
+            "text": "Höchste Standards bei jeder Lieferung."
+        },
+        "flexibility": {
+            "title": "Flexibilität",
+            "text": "Maßgeschneiderte Lösungen für Ihre individuellen Bedürfnisse."
+        },
+        "vision": {
+            "title": "Globale Vision",
+            "text": "Märkte verbinden, um dauerhafte Chancen zu schaffen."
+        }
+    },
+    "stats": {
+        "years": "Jahre Erfahrung",
+        "continents": "Kontinente",
+        "countries": "Betreute Länder"
+    },
+    "mv": {
+        "mission": {
+            "tag": "Mission",
+            "title": "Unsere Mission",
+            "text": "Globale Märkte zu verbinden, indem wir zuverlässige Beschaffung, hochwertige Produkte und nahtlose Handelslösungen bieten, die nachhaltiges Wachstum für unsere Partner schaffen."
+        },
+        "vision": {
+            "tag": "Vision",
+            "title": "Unsere Vision",
+            "text": "Ein vertrauenswürdiger globaler Handelspartner zu sein, der dafür bekannt ist, Unternehmen zu verbinden, Gemeinschaften zu stärken und eine wohlhabendere Welt aufzubauen."
+        }
+    },
+    "cta": {
+        "tag": "Lassen Sie uns zusammenarbeiten",
+        "title": "Werden Sie unser Handelspartner",
+        "text": "Lassen Sie uns gemeinsam neue Chancen schaffen.",
+        "quote": "Angebot anfordern",
+        "contact": "Kontakt aufnehmen"
+    },
+    "footer": {
+        "about": "Ihr globaler Beschaffungs- und Handelspartner für eine stärkere, vernetztere Zukunft.",
+        "quickLinks": "Schnellzugriff",
+        "connect": "Kontakt aufnehmen",
+        "rights": "Alle Rechte vorbehalten.",
+        "privacy": "Datenschutzerklärung",
+        "terms": "Nutzungsbedingungen",
+        "backToTop": "Nach oben"
+    },
+    "about": {
+        "group": "Internationale Handels- und Investmentgruppe",
+        "heroTitle": "Märkte verbinden. Chancen schaffen.",
+        "tagline": "Ihr zuverlässiger Partner für internationalen Handel und Investitionen.",
+        "aboutTitle": "Über uns",
+        "lead": "BAVIONA GROUP ist eine internationale Handels- und Investmentgruppe, die Märkte, Unternehmen und Geschäftsmöglichkeiten miteinander verbindet.",
+        "paragraphs": [
+            "Wir sind auf die Entwicklung internationaler Kooperationen, die Organisation von Export- und Importgeschäften sowie die Begleitung von Handelsprojekten spezialisiert.",
+            "Unser Team unterstützt Unternehmen beim Eintritt in neue Märkte, bei der Suche nach zuverlässigen Partnern und beim Aufbau langfristiger Geschäftsbeziehungen."
+        ],
+        "geoIntro": "Unsere Geschäftstätigkeit erstreckt sich auf:",
+        "regions": [
+            "Europa",
+            "Zentralasien",
+            "Ostasien",
+            "Naher Osten",
+            "Weitere internationale Märkte"
+        ],
+        "closing": "Wir schaffen die Voraussetzungen für eine erfolgreiche internationale Zusammenarbeit und nachhaltiges Unternehmenswachstum.",
+        "highlight": "BAVIONA GROUP — Ihr zuverlässiger Partner im internationalen Handel.",
+        "tradeTitle": "Internationaler Handel",
+        "tradeText": [
+            "Wir bieten umfassende Unterstützung bei internationalen Handelsgeschäften.",
+            "Von der Partnersuche bis zur Organisation der Lieferungen wird jeder Schritt von unserem professionellen Team begleitet."
+        ],
+        "steps": [
+            "Marktanalyse und Identifizierung von Geschäftsmöglichkeiten",
+            "Suche und Überprüfung von Geschäftspartnern",
+            "Organisation von Export- und Importgeschäften",
+            "Logistik und Lieferbegleitung",
+            "Aufbau langfristiger Partnerschaften"
+        ],
+        "sectorsTitle": "Unsere Tätigkeitsbereiche",
+        "sectors": [
+            {
+                "name": "Internationaler Handel",
+                "text": "Organisation von Export- und Importgeschäften sowie Ausbau internationaler Handelsbeziehungen."
+            },
+            {
+                "name": "Investitionen",
+                "text": "Identifizierung von Investitionsmöglichkeiten und Begleitung vielversprechender Projekte."
+            },
+            {
+                "name": "Partnerschaften",
+                "text": "Aufbau langfristiger Beziehungen zu internationalen Unternehmen und Organisationen."
+            }
+        ],
+        "valuesTitle": "Unsere Werte",
+        "valuesIntro": "Die Grundsätze, die unser Handeln bestimmen:",
+        "values": [
+            {
+                "name": "Zuverlässigkeit",
+                "text": "Wir halten unsere Verpflichtungen ein und bauen Beziehungen auf Vertrauen auf."
+            },
+            {
+                "name": "Professionalität",
+                "text": "Wir gewährleisten hohe Qualitätsstandards in jeder Phase unserer Arbeit."
+            },
+            {
+                "name": "Partnerschaft",
+                "text": "Wir setzen auf eine langfristige und für beide Seiten vorteilhafte Zusammenarbeit."
+            },
+            {
+                "name": "Weiterentwicklung",
+                "text": "Wir erschließen kontinuierlich neue Möglichkeiten und verbessern unsere Arbeitsweise."
+            }
+        ],
+        "missionTitle": "Unsere Mission",
+        "mission": "Wir schaffen optimale Möglichkeiten für internationalen Handel, Investitionen und eine für beide Seiten vorteilhafte Zusammenarbeit.",
+        "visionTitle": "Unsere Vision",
+        "vision": "Wir möchten ein zuverlässiger internationaler Partner werden, der Märkte verbindet und neue Geschäftsmöglichkeiten eröffnet."
+    },
+    "team": {
+        "title": "Management",
+        "members": {
+            "guzal": {
+                "role": "Leiterin Exportgeschäft"
+            },
+            "makhsud": {
+                "role": "Leiter für die Zusammenarbeit mit europäischen Unternehmen"
+            },
+            "ibragim": {
+                "role": "Manager für die Zusammenarbeit mit asiatischen Ländern"
+            }
+        }
+    },
+    "services": {
+        "heroTitle": "Unsere Dienstleistungen",
+        "heroText": "Umfassende Dienstleistungen im internationalen Handel: von der Suche nach dem passenden Produkt bis zur Organisation der grenzüberschreitenden Lieferung.",
+        "whatTitle": "Was wir tun",
+        "whatText": "Wir verbinden Hersteller mit Käufern weltweit und übernehmen die Organisation aller dazwischenliegenden Prozesse.",
+        "items": [
+            {
+                "name": "Produktsourcing",
+                "desc": "Wir finden Hersteller und Produkte, die Ihren Anforderungen an Qualität, Menge und Zielmarkt entsprechen."
+            },
+            {
+                "name": "Lieferantenentwicklung",
+                "desc": "Wir bauen Beziehungen zu Herstellern und Lieferanten auf und pflegen diese, damit Käufer auf eine zuverlässige Lieferbasis zugreifen können."
+            },
+            {
+                "name": "Kommerzielle Verhandlungen",
+                "desc": "Wir unterstützen beide Parteien dabei, transparente und für beide Seiten vorteilhafte Geschäftsbedingungen zu vereinbaren."
+            },
+            {
+                "name": "Export- und Importgeschäfte",
+                "desc": "Wir koordinieren Export- und Importprozesse – von der Dokumentation bis zum grenzüberschreitenden Warentransport."
+            },
+            {
+                "name": "Internationale Logistik",
+                "desc": "Wir koordinieren Transport und Lieferung, damit die Waren gemäß den vereinbarten Bedingungen beim Käufer ankommen."
+            },
+            {
+                "name": "Globale Lieferketten",
+                "desc": "Wir organisieren langfristige Lieferungen in Europa, Asien, Nord- und Südamerika, Afrika und Ozeanien."
+            }
+        ],
+        "howTitle": "So arbeiten wir",
+        "steps": [
+            {
+                "name": "Anfrage",
+                "text": "Sie teilen uns Ihre Anforderungen mit: Produkt, Menge und Bestimmungsort."
+            },
+            {
+                "name": "Beschaffung",
+                "text": "Wir suchen nach geeigneten Herstellern und zuverlässigen Lieferanten."
+            },
+            {
+                "name": "Konditionen",
+                "text": "Wir unterstützen die Parteien bei der Vereinbarung der Geschäftsbedingungen."
+            },
+            {
+                "name": "Lieferung",
+                "text": "Wir koordinieren die Logistik bis zur Ankunft der Waren beim Käufer."
+            }
+        ],
+        "sectorsTitle": "Branchen und Produktkategorien",
+        "sectorsText": "Unsere Dienstleistungen umfassen folgende Produktkategorien.",
+        "sectors": [
+            "Biologische Produkte",
+            "Lebensmittel und Agrarprodukte",
+            "Rohstoffe und Handelsgüter",
+            "Allgemeiner Handel und globale Lieferketten"
+        ]
+    },
+    "resources": {
+        "heroTitle": "Ressourcen",
+        "heroText": "Dokumente und Antworten, mit denen Sie BAVIONA GROUP vor Beginn einer Zusammenarbeit kennenlernen können.",
+        "downloadsTitle": "Downloads",
+        "downloadsText": "Erhalten Sie die wichtigsten Informationen in einer Datei.",
+        "downloadPdf": "PDF herunterladen",
+        "files": {
+            "company": {
+                "name": "Unternehmensprofil",
+                "text": "Ein Überblick über BAVIONA GROUP, unsere Tätigkeitsbereiche und unsere Arbeitsweise."
+            },
+            "product": {
+                "name": "Produktsortiment",
+                "text": "Unsere Produktkategorien: biologische Produkte, Lebensmittel, Agrarprodukte und Rohstoffe."
+            },
+            "partner": {
+                "name": "Partneranfrageformular",
+                "text": "Ein kurzes Formular zur Beschreibung des gewünschten Produkts, der Menge und des Bestimmungsorts."
+            }
+        },
+        "faqTitle": "Häufig gestellte Fragen",
+        "faq": {
+            "products": {
+                "q": "Welche Produkte liefern Sie?",
+                "a": "Wir handeln mit biologischen Produkten, Lebensmitteln und Agrarrohstoffen (einschließlich frischem und verarbeitetem Gemüse), natürlichen Rohstoffen sowie einer breiten Palette weiterer Waren für verschiedene Branchen."
+            },
+            "regions": {
+                "q": "In welchen Regionen sind Sie tätig?",
+                "a": "Unsere Handelsaktivitäten erstrecken sich auf Europa, Asien, Nord- und Südamerika, Afrika und Ozeanien."
+            },
+            "start": {
+                "q": "Wie kann ich eine Zusammenarbeit beginnen?",
+                "a": "Senden Sie uns eine Anfrage über die Kontaktseite. Teilen Sie uns mit, welches Produkt Sie benötigen, welche Menge ungefähr vorgesehen ist und wohin die Lieferung erfolgen soll. Wir melden uns mit den nächsten Schritten bei Ihnen."
+            },
+            "logistics": {
+                "q": "Unterstützen Sie auch bei der Logistik?",
+                "a": "Ja. Wir koordinieren Export- und Importgeschäfte sowie die internationale Logistik im Rahmen des Lieferprozesses."
+            },
+            "quality": {
+                "q": "Was ist mit Qualitätsstandards und Dokumenten?",
+                "a": "Wir legen großen Wert auf Produktqualität und geltende Standards. Die erforderlichen Dokumente und Zertifikate hängen vom Produkt und vom Bestimmungsmarkt ab. Bitte geben Sie diese Anforderungen in Ihrer Anfrage an."
+            }
+        },
+        "ctaTitle": "Keine Antwort auf Ihre Frage gefunden?",
+        "contactButton": "Kontaktieren Sie uns"
+    },
+    "contact": {
+        "heroTitle": "Kontaktieren Sie uns",
+        "heroText": "Teilen Sie uns mit, welches Produkt Sie benötigen, in welcher Menge und wohin es geliefert werden soll. Wir melden uns mit den nächsten Schritten bei Ihnen.",
+        "email": "E-Mail",
+        "phone": "Telefon",
+        "address": "Adresse",
+        "addressValue": "2 Zanjirbog-Straße, Bezirk Yakkasaray, Taschkent 100031, Republik Usbekistan",
+        "name": "Name",
+        "company": "Unternehmen",
+        "namePlaceholder": "Geben Sie Ihren Namen ein",
+        "companyPlaceholder": "Geben Sie Ihren Firmennamen ein",
+        "emailPlaceholder": "Geben Sie Ihre E-Mail-Adresse ein",
+        "phonePlaceholder": "Geben Sie Ihre Telefonnummer ein",
+        "interest": "Ich interessiere mich für",
+        "interests": {
+            "biological": "Biologische Produkte",
+            "food": "Lebensmittel und Agrarprodukte",
+            "rawMaterials": "Rohstoffe und Handelsgüter",
+            "generalTrading": "Allgemeiner Handel und globale Lieferungen",
+            "other": "Sonstiges"
+        },
+        "message": "Nachricht",
+        "messagePlaceholder": "Beschreiben Sie Ihre Anfrage ausführlicher...",
+        "sending": "Wird gesendet...",
+        "submit": "Nachricht senden",
+        "success": "Vielen Dank! Ihre Nachricht wurde gesendet. Wir werden uns in Kürze bei Ihnen melden.",
+        "error": "Leider ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut oder schreiben Sie uns eine E-Mail."
+    }
+}

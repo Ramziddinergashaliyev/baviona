@@ -1,0 +1,369 @@
+{
+    "nav": {
+        "home": "Home",
+        "about": "About Us",
+        "services": "Our Services",
+        "resources": "Resources",
+        "contact": "Contact Us"
+    },
+    "header": {
+        "quote": "Get a Quote",
+        "menu": "Menu"
+    },
+    "hero": {
+        "badge": "Global Sourcing & Trade Partner",
+        "title": "Connecting Markets.",
+        "titleAccent": "Creating Opportunities.",
+        "text": "Your global sourcing and trade partner for a stronger, more connected tomorrow.",
+        "explore": "Explore Solutions",
+        "contact": "Contact Us"
+    },
+    "features": {
+        "network": {
+            "title": "Global Network",
+            "text": "Access to verified suppliers across 50+ countries."
+        },
+        "partners": {
+            "title": "Trusted Partners",
+            "text": "Rigorous verification for quality and compliance."
+        },
+        "support": {
+            "title": "End-to-End Support",
+            "text": "Sourcing, logistics, and after-sales support."
+        },
+        "scalable": {
+            "title": "Scalable Solutions",
+            "text": "Tailored sourcing solutions for businesses of all sizes."
+        }
+    },
+    "who": {
+        "tag": "About Baviona",
+        "title": "Who",
+        "titleAccent": "We Are",
+        "text": "Baviona Group is a global sourcing and trade partner dedicated to connecting businesses with trusted suppliers, high-quality products, and reliable logistics solutions. We simplify international trade, create value across borders, and help our partners grow with confidence.",
+        "button": "Learn More",
+        "cards": {
+            "sourcing": {
+                "title": "Sourcing Excellence",
+                "text": "We identify the right suppliers to match your exact requirements."
+            },
+            "quality": {
+                "title": "Quality Assurance",
+                "text": "Strict quality control and inspections to ensure global standards."
+            },
+            "logistics": {
+                "title": "Reliable Logistics",
+                "text": "Efficient shipping and delivery to keep your business moving."
+            }
+        }
+    },
+    "directions": {
+        "title": "Our Core",
+        "titleAccent": "Directions",
+        "subAccent": "Diverse lines",
+        "sub": "of products. Global reach. Real opportunities.",
+        "items": {
+            "biological": {
+                "title": "Biological Products",
+                "text": "Ingredients, extracts, and bio-based solutions for a healthier tomorrow."
+            },
+            "food": {
+                "title": "Food & Agricultural Products",
+                "text": "Quality food and agricultural commodities from trusted sources."
+            },
+            "raw": {
+                "title": "Raw Materials & Commodities",
+                "text": "Essential materials for industry and global supply chains."
+            },
+            "trading": {
+                "title": "General Trading & Global Supply",
+                "text": "Flexible trading solutions across a wide range of products."
+            }
+        }
+    },
+    "global": {
+        "tag": "Worldwide Reach",
+        "title": "Global Trade",
+        "titleAccent": "Without Borders",
+        "text": "We connect markets across the globe, building stronger supply chains and creating new opportunities for businesses everywhere.",
+        "button": "Our Global Network",
+        "regions": {
+            "northAmerica": "North America",
+            "europe": "Europe",
+            "asia": "Asia",
+            "africa": "Africa",
+            "southAmerica": "South America",
+            "oceania": "Oceania"
+        }
+    },
+    "approach": {
+        "reliability": {
+            "title": "Reliability",
+            "text": "Dependable partners delivering consistent results."
+        },
+        "quality": {
+            "title": "Quality",
+            "text": "Highest standards in every shipment."
+        },
+        "flexibility": {
+            "title": "Flexibility",
+            "text": "Tailored solutions for your unique needs."
+        },
+        "vision": {
+            "title": "Global Vision",
+            "text": "Connecting markets to create lasting opportunities."
+        }
+    },
+    "stats": {
+        "years": "Years of Experience",
+        "continents": "Continents",
+        "countries": "Countries Served"
+    },
+    "mv": {
+        "mission": {
+            "tag": "Mission",
+            "title": "Our Mission",
+            "text": "To bridge global markets by providing reliable sourcing, quality products, and seamless trade solutions that create sustainable growth for our partners."
+        },
+        "vision": {
+            "tag": "Vision",
+            "title": "Our Vision",
+            "text": "To be a trusted global trade partner, recognized for connecting businesses, empowering communities, and building a more prosperous world."
+        }
+    },
+    "cta": {
+        "tag": "Let's Work Together",
+        "title": "Become Our Trade Partner",
+        "text": "Let's create new opportunities together.",
+        "quote": "Get a Quote",
+        "contact": "Contact Us"
+    },
+    "footer": {
+        "about": "Your global sourcing and trade partner for a stronger, more connected tomorrow.",
+        "quickLinks": "Quick Links",
+        "connect": "Connect With Us",
+        "rights": "All rights reserved.",
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service",
+        "backToTop": "Back to top"
+    },
+    "about": {
+        "group": "International Trade and Investment Group",
+        "heroTitle": "Connecting Markets. Creating Opportunities.",
+        "tagline": "Your trusted partner in international trade and investment.",
+        "aboutTitle": "About Us",
+        "lead": "BAVIONA GROUP is an international trade and investment group connecting markets, businesses and opportunities.",
+        "paragraphs": [
+            "We specialize in developing international cooperation, managing export and import operations, and supporting trade projects.",
+            "Our team helps companies enter new markets, find reliable partners and establish long-term business relationships."
+        ],
+        "geoIntro": "Our business activities cover:",
+        "regions": [
+            "Europe",
+            "Central Asia",
+            "East Asia",
+            "Middle East",
+            "Other international markets"
+        ],
+        "closing": "We create opportunities for effective international cooperation and sustainable business growth.",
+        "highlight": "BAVIONA GROUP — your trusted partner in international trade.",
+        "tradeTitle": "International Trade",
+        "tradeText": [
+            "We provide comprehensive support for international trade operations.",
+            "From finding business partners to organizing deliveries, every stage is managed by our professional team."
+        ],
+        "steps": [
+            "Market analysis and opportunity research",
+            "Business partner search and verification",
+            "Organization of export and import operations",
+            "Logistics and delivery management",
+            "Development of long-term partnerships"
+        ],
+        "sectorsTitle": "Our Business Areas",
+        "sectors": [
+            {
+                "name": "International Trade",
+                "text": "Organization of export and import operations and development of international trade relations."
+            },
+            {
+                "name": "Investment",
+                "text": "Identifying investment opportunities and supporting promising projects."
+            },
+            {
+                "name": "Partnerships",
+                "text": "Building long-term relationships with international companies and organizations."
+            }
+        ],
+        "valuesTitle": "Our Values",
+        "valuesIntro": "The principles that guide everything we do:",
+        "values": [
+            {
+                "name": "Reliability",
+                "text": "We fulfill our commitments and build relationships based on trust."
+            },
+            {
+                "name": "Professionalism",
+                "text": "We maintain high standards of quality at every stage of our work."
+            },
+            {
+                "name": "Partnership",
+                "text": "We focus on mutually beneficial and long-term cooperation."
+            },
+            {
+                "name": "Growth",
+                "text": "We continuously explore new opportunities and improve our approach."
+            }
+        ],
+        "missionTitle": "Our Mission",
+        "mission": "To create effective opportunities for international trade, investment and mutually beneficial cooperation.",
+        "visionTitle": "Our Vision",
+        "vision": "To become a trusted international partner connecting markets and opening new opportunities for businesses."
+    },
+    "team": {
+        "title": "Management",
+        "members": {
+            "guzal": {
+                "role": "Head of Export Operations"
+            },
+            "makhsud": {
+                "role": "Head of European Business Relations"
+            },
+            "ibragim": {
+                "role": "Manager of Asian Business Relations"
+            }
+        }
+    },
+    "services": {
+        "heroTitle": "Our Services",
+        "heroText": "Comprehensive international trading services: from finding the right product to coordinating its delivery across borders.",
+        "whatTitle": "What We Do",
+        "whatText": "We connect producers with global buyers and take care of the steps in between.",
+        "items": [
+            {
+                "name": "Product Sourcing",
+                "desc": "We find producers and products that match your requirements for quality, volume and destination market."
+            },
+            {
+                "name": "Supplier Development",
+                "desc": "We build and maintain relationships with manufacturers and suppliers, so buyers get a dependable supply base."
+            },
+            {
+                "name": "Commercial Negotiations",
+                "desc": "We help both sides agree on clear commercial terms based on transparency and mutual benefit."
+            },
+            {
+                "name": "Export and Import Operations",
+                "desc": "We coordinate the export-import side of each deal, from documents to the movement of goods between countries."
+            },
+            {
+                "name": "International Logistics",
+                "desc": "We coordinate transport and delivery so goods reach the buyer on the agreed terms."
+            },
+            {
+                "name": "Global Supply Chains",
+                "desc": "We organise long-term supply across Europe, Asia, North and South America, Africa and Oceania."
+            }
+        ],
+        "howTitle": "How We Work",
+        "steps": [
+            {
+                "name": "Request",
+                "text": "You tell us what you need: product, volume and destination."
+            },
+            {
+                "name": "Sourcing",
+                "text": "We search for suitable producers and suppliers."
+            },
+            {
+                "name": "Terms",
+                "text": "We help agree commercial terms between the parties."
+            },
+            {
+                "name": "Delivery",
+                "text": "We coordinate logistics until the goods arrive."
+            }
+        ],
+        "sectorsTitle": "Sectors We Serve",
+        "sectorsText": "Our services cover the following product categories.",
+        "sectors": [
+            "Biological Products",
+            "Food & Agricultural Products",
+            "Raw Materials & Commodities",
+            "General Trading & Global Supply"
+        ]
+    },
+    "resources": {
+        "heroTitle": "Resources",
+        "heroText": "Documents and answers that help you get to know BAVIONA GROUP before we talk.",
+        "downloadsTitle": "Downloads",
+        "downloadsText": "Get the main information in one file.",
+        "downloadPdf": "Download PDF",
+        "files": {
+            "company": {
+                "name": "Company Profile",
+                "text": "An overview of BAVIONA GROUP, our sectors and our approach."
+            },
+            "product": {
+                "name": "Product Range",
+                "text": "Product categories we trade: biological, food and agricultural products, and raw materials."
+            },
+            "partner": {
+                "name": "Partner Request Form",
+                "text": "A short form to describe the product, volume and destination you need."
+            }
+        },
+        "faqTitle": "Frequently Asked Questions",
+        "faq": {
+            "products": {
+                "q": "What products do you supply?",
+                "a": "We trade biological products, food and agricultural commodities (including fresh and processed vegetables), natural raw materials and a wide range of other goods for different industries."
+            },
+            "regions": {
+                "q": "Which regions do you work with?",
+                "a": "Our trade interests cover Europe, Asia, North and South America, Africa and Oceania."
+            },
+            "start": {
+                "q": "How do I start working with you?",
+                "a": "Send us a request through the contact page. Tell us which product you need, the approximate volume and the destination. We will come back to you with the next steps."
+            },
+            "logistics": {
+                "q": "Do you help with logistics?",
+                "a": "Yes. We coordinate export-import operations and international logistics as part of the supply process."
+            },
+            "quality": {
+                "q": "What about quality standards and documents?",
+                "a": "We pay close attention to product quality and applicable standards. Required documents and certificates depend on the product and the destination market, so please mention them in your request."
+            }
+        },
+        "ctaTitle": "Did not find your answer?",
+        "contactButton": "Contact Us"
+    },
+    "contact": {
+        "heroTitle": "Contact Us",
+        "heroText": "Tell us which product you need, the volume and the destination. We will reply with the next steps.",
+        "email": "Email",
+        "phone": "Phone",
+        "address": "Address",
+        "addressValue": "2 Zanjirbog Street, Yakkasaray District, Tashkent 100031, Republic of Uzbekistan",
+        "name": "Name",
+        "company": "Company",
+        "namePlaceholder": "Enter your name",
+        "companyPlaceholder": "Enter your company name",
+        "emailPlaceholder": "Enter your email",
+        "phonePlaceholder": "Enter your phone number",
+        "interest": "I am interested in",
+        "interests": {
+            "biological": "Biological Products",
+            "food": "Food & Agricultural Products",
+            "rawMaterials": "Raw Materials & Commodities",
+            "generalTrading": "General Trading & Global Supply",
+            "other": "Other"
+        },
+        "message": "Message",
+        "messagePlaceholder": "Tell us more about your request...",
+        "sending": "Sending...",
+        "submit": "Send Message",
+        "success": "Thank you! Your message has been sent. We will contact you soon.",
+        "error": "Something went wrong. Please try again or write to us by email."
+    }
+}

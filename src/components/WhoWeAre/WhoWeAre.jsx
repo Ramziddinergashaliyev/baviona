@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { FiArrowRight, FiArrowUpRight } from 'react-icons/fi';
 import img1 from '../../assets/who1.webp';
 import img2 from '../../assets/who2.webp';
@@ -6,9 +7,9 @@ import img3 from '../../assets/who3.webp';
 import './WhoWeAre.scss';
 
 const cards = [
-  { img: img1, title: 'Sourcing Excellence', text: 'We identify the right suppliers to match your exact requirements.' },
-  { img: img2, title: 'Quality Assurance', text: 'Strict quality control and inspections to ensure global standards.' },
-  { img: img3, title: 'Reliable Logistics', text: 'Efficient shipping and delivery to keep your business moving.' },
+  { key: 'sourcing', img: img1 },
+  { key: 'quality', img: img2 },
+  { key: 'logistics', img: img3 },
 ];
 
 const useInView = (threshold = 0.2) => {
@@ -35,6 +36,7 @@ const useInView = (threshold = 0.2) => {
 };
 
 const WhoWeAre = () => {
+  const { t } = useTranslation();
   const [ref, visible] = useInView();
 
   return (
@@ -44,32 +46,28 @@ const WhoWeAre = () => {
 
       <div className="who__container container">
         <div className="who__info">
-          <span className="who__tag">About Baviona</span>
+          <span className="who__tag">{t('who.tag')}</span>
           <h2 className="who__title">
-            Who <span>We Are</span>
+            {t('who.title')} <span>{t('who.titleAccent')}</span>
           </h2>
-          <p className="who__text">
-            Baviona Group is a global sourcing and trade partner dedicated to connecting businesses with trusted
-            suppliers, high-quality products, and reliable logistics solutions. We simplify international trade,
-            create value across borders, and help our partners grow with confidence.
-          </p>
+          <p className="who__text">{t('who.text')}</p>
           <a href="/about" className="who__btn">
-            Learn More <FiArrowRight />
+            {t('who.button')} <FiArrowRight />
           </a>
         </div>
 
         {cards.map((c, i) => (
-          <article key={c.title} className="who__card" style={{ '--i': i }}>
+          <article key={c.key} className="who__card" style={{ '--i': i }}>
             <div className="who__card-media">
-              <img className="who__card-img" src={c.img} alt={c.title} />
+              <img className="who__card-img" src={c.img} alt={t(`who.cards.${c.key}.title`)} />
               <span className="who__card-num">0{i + 1}</span>
               <span className="who__card-arrow">
                 <FiArrowUpRight />
               </span>
             </div>
             <div className="who__card-body">
-              <h4 className="who__card-title">{c.title}</h4>
-              <p className="who__card-text">{c.text}</p>
+              <h4 className="who__card-title">{t(`who.cards.${c.key}.title`)}</h4>
+              <p className="who__card-text">{t(`who.cards.${c.key}.text`)}</p>
             </div>
           </article>
         ))}
