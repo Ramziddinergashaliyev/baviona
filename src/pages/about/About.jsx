@@ -241,9 +241,9 @@ import './about.scss';
 const TEAM = [
     {
         img: img1,
-        name: 'Guzal Mannaeva',
+        name: 'Guzal Manaeva',
         role: 'team.members.guzal.role',
-        email: 'gmannaeva@baviona.com',
+        email: 'gmanaeva@baviona.com',
         phone: '+998 90 912 93 83',
     },
     {
