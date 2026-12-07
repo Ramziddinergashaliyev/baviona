@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { FiArrowRight, FiMail } from 'react-icons/fi';
-import vd from '../../assets/video/bg-vd.mp4';
+import vd from '../../assets/video/bgVd.mp4';
 import './Hero.scss';
 
 const Hero = () => {

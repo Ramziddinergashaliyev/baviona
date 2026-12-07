@@ -119,7 +119,6 @@ $navy: #0b2240;
     }
   }
 
-  /* ===== Qit'alar (shisha kartalar) ===== */
   &__regions {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
@@ -147,7 +146,6 @@ $navy: #0b2240;
       border-color 0.3s;
     transition-delay: calc(var(--i) * 0.1s + 0.5s), calc(var(--i) * 0.1s + 0.5s), 0s, 0s;
 
-    // pastdagi oltin chiziq
     &::after {
       content: '';
       position: absolute;
@@ -184,7 +182,6 @@ $navy: #0b2240;
     line-height: 1.25;
   }
 
-  /* ===== Ekranga kirganda ===== */
   &--visible {
     .global__bg {
       transform: scale(1);
@@ -201,7 +198,6 @@ $navy: #0b2240;
     }
   }
 
-  /* ===== Responsive ===== */
   @media (max-width: 1200px) {
     &__regions {
       grid-template-columns: repeat(3, 1fr);

@@ -1,87 +1,3 @@
-// .directions {
-//   padding: 24px 0 48px;
-
-//   &__container {
-//     width: 100%;
-//     max-width: 1200px;
-//     margin: 0 auto;
-//     padding: 0 24px;
-//   }
-
-//   &__title {
-//     position: relative;
-//     font-size: 22px;
-//     font-weight: 600;
-//     color: #0b2240;
-//     padding-bottom: 10px;
-//     margin-bottom: 10px;
-
-//     &::after {
-//       content: '';
-//       position: absolute;
-//       left: 0;
-//       bottom: 0;
-//       width: 38px;
-//       height: 2px;
-//       background: #d4a24c;
-//     }
-//   }
-
-//   &__sub { font-size: 14px; color: #5d6b7e; margin-bottom: 20px; }
-//   &__sub-accent { color: #d4a24c; }
-
-//   &__grid {
-//     display: grid;
-//     grid-template-columns: repeat(4, 1fr);
-//     gap: 12px;
-//   }
-
-//   &__card {
-//     background: #f5f7fa;
-//     border-radius: 8px;
-//     overflow: hidden;
-//     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-//   }
-
-//   &__img { width: 100%; height: 150px; object-fit: cover; }
-
-//   &__body {
-//     display: flex;
-//     justify-content: space-between;
-//     align-items: flex-end;
-//     gap: 10px;
-//     padding: 12px;
-//   }
-
-//   &__card-title { font-size: 12.5px; font-weight: 600; color: #0b2240; margin-bottom: 4px; }
-//   &__card-text { font-size: 11px; color: #5d6b7e; line-height: 1.45; }
-
-//   &__arrow {
-//     flex-shrink: 0;
-//     width: 34px;
-//     height: 34px;
-//     display: flex;
-//     align-items: center;
-//     justify-content: center;
-//     border-radius: 50%;
-//     border: 1.5px solid #d4a24c;
-//     color: #d4a24c;
-//     font-size: 16px;
-//     transition: 0.2s;
-
-//     &:hover { background: #d4a24c; color: #fff; }
-//   }
-
-//   @media (max-width: 991px) {
-//     &__grid { grid-template-columns: repeat(2, 1fr); }
-//   }
-
-//   @media (max-width: 575px) {
-//     &__grid { grid-template-columns: 1fr; }
-//   }
-// }
-
-
 $gold: #d4a24c;
 $gold-dark: #b8872f;
 $navy: #0b2240;
@@ -318,7 +234,6 @@ $text: #5d6b7e;
     transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.3s, color 0.3s, box-shadow 0.3s;
   }
 
-  // kartaning pastidagi oltin chiziq, hover'da chapdan o'ngga to'ladi
   &__line {
     position: absolute;
     left: 0;
@@ -331,7 +246,6 @@ $text: #5d6b7e;
     transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
   }
 
-  /* ===== Ekranga kirganda ===== */
   &--visible {
     .directions__head {
       opacity: 1;
@@ -348,7 +262,6 @@ $text: #5d6b7e;
     }
   }
 
-  /* ===== Responsive ===== */
   @media (max-width: 1200px) {
     &__grid {
       grid-template-columns: repeat(2, 1fr);
@@ -392,7 +305,6 @@ $text: #5d6b7e;
   }
 }
 
-// animatsiyani xohlamaydigan foydalanuvchilar uchun
 @media (prefers-reduced-motion: reduce) {
   .directions__blob {
     animation: none;
