@@ -27,6 +27,7 @@ const useInView = (threshold = 0.15) => {
       },
       { threshold }
     );
+
     observer.observe(el);
     return () => observer.disconnect();
   }, [threshold]);
